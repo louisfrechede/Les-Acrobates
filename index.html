@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Les Acrobates, brasserie française au cœur du Marais, face au Centre Pompidou. Cuisine maison, ambiance vintage, service continu de 7h à 2h. Réservez votre table.">
+    <meta name="keywords" content="brasserie Paris Marais, restaurant Beaubourg, restaurant rue du Renard, Les Acrobates Paris, brasserie 4ème, restaurant Centre Pompidou">
+    <meta name="author" content="Les Acrobates">
+
+    <meta property="og:title" content="Les Acrobates · Brasserie au cœur du Marais">
+    <meta property="og:description" content="Brasserie française face au Centre Pompidou. Service continu, ambiance vintage, cuisine maison.">
+    <meta property="og:image" content="assets/devanture.jpg">
+    <meta property="og:type" content="restaurant.restaurant">
+    <meta property="og:url" content="https://www.lesacrobates.fr">
+    <meta property="og:locale" content="fr_FR">
+
+    <title>Les Acrobates · Brasserie parisienne au cœur du Marais</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Les Acrobates",
+        "image": "https://www.lesacrobates.fr/assets/devanture.jpg",
+        "@id": "https://www.lesacrobates.fr",
+        "url": "https://www.lesacrobates.fr",
+        "telephone": "+33142729870",
+        "priceRange": "€€",
+        "servesCuisine": ["French", "Brasserie"],
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "20 Rue du Renard",
+            "addressLocality": "Paris",
+            "postalCode": "75004",
+            "addressCountry": "FR"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 48.8590,
+            "longitude": 2.3520
+        },
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+                "opens": "07:00",
+                "closes": "02:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Sunday",
+                "opens": "08:00",
+                "closes": "00:00"
+            }
+        ],
+        "acceptsReservations": "True",
+        "menu": "https://www.lesacrobates.fr/#carte",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.6",
+            "reviewCount": "1053"
+        }
+    }
+    </script>
+</head>
+<body>
+
+    <nav class="nav" id="nav">
+        <div class="nav__inner">
+            <a href="#hero" class="nav__logo" aria-label="Les Acrobates - Accueil">
+                <span class="nav__logo-text">Les Acrobates</span>
+            </a>
+            <ul class="nav__menu">
+                <li><a href="#histoire">Maison</a></li>
+                <li><a href="#carte">Carte</a></li>
+                <li><a href="#galerie">Ambiance</a></li>
+                <li><a href="#infos">Nous trouver</a></li>
+            </ul>
+            <a href="tel:+33142729870" class="nav__cta">Réserver · 01 42 72 98 70</a>
+            <button class="nav__burger" aria-label="Ouvrir le menu" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="hero" id="hero">
+        <div class="hero__bg">
+            <img src="assets/devanture.jpg" alt="Devanture Les Acrobates - 20 rue du Renard Paris" class="hero__img">
+            <div class="hero__overlay"></div>
+        </div>
+
+        <div class="hero__content">
+            <p class="hero__eyebrow">Depuis le cœur du Marais · Paris IV</p>
+            <h1 class="hero__title">
+                <span class="hero__title-line">Une brasserie</span>
+                <span class="hero__title-line hero__title-line--accent">d'équilibre</span>
+                <span class="hero__title-line">face à Beaubourg.</span>
+            </h1>
+            <p class="hero__sub">Cuisine maison, terrasse au soleil et bar ouvert sans interruption de 7h à 2h.</p>
+
+            <div class="hero__ctas">
+                <a href="tel:+33142729870" class="btn btn--primary">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                    Appeler pour réserver
+                </a>
+                <a href="#carte" class="btn btn--ghost">Découvrir la carte</a>
+            </div>
+
+            <div class="hero__meta">
+                <div class="hero__meta-item">
+                    <span class="hero__meta-label">Note Google</span>
+                    <span class="hero__meta-value">4,6 / 5 · 1053 avis</span>
+                </div>
+                <div class="hero__meta-divider"></div>
+                <div class="hero__meta-item">
+                    <span class="hero__meta-label">Service continu</span>
+                    <span class="hero__meta-value">7j/7 · 7h - 2h</span>
+                </div>
+                <div class="hero__meta-divider"></div>
+                <div class="hero__meta-item">
+                    <span class="hero__meta-label">À 2 min</span>
+                    <span class="hero__meta-value">du Centre Pompidou</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero__marquee">
+            <div class="hero__marquee-track">
+                <span>Brasserie maison</span><span>·</span>
+                <span>Cuisine continue</span><span>·</span>
+                <span>Terrasse Marais</span><span>·</span>
+                <span>Brunch dimanche</span><span>·</span>
+                <span>Happy hours 16h-21h</span><span>·</span>
+                <span>Brasserie maison</span><span>·</span>
+                <span>Cuisine continue</span><span>·</span>
+                <span>Terrasse Marais</span><span>·</span>
+                <span>Brunch dimanche</span><span>·</span>
+                <span>Happy hours 16h-21h</span><span>·</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="histoire" id="histoire">
+        <div class="histoire__inner">
+            <div class="histoire__label">
+                <span class="histoire__num">01</span>
+                <span class="histoire__cat">La Maison</span>
+            </div>
+
+            <div class="histoire__grid">
+                <div class="histoire__text">
+                    <h2 class="section__title">
+                        On y vient <em>pour les frites</em>,<br>
+                        on y revient <em>pour la maison</em>.
+                    </h2>
+                    <div class="histoire__body">
+                        <p>Au 20 rue du Renard, à deux pas du Centre Pompidou, Les Acrobates posent leurs valises depuis plusieurs années. Une brasserie comme on les aime : déco vintage assumée, lumières chaudes, banquettes patinées, et cette ambiance qui fait qu'on s'attarde un peu plus que prévu.</p>
+                        <p>Aux fourneaux, le chef Louis travaille des produits simples, généreux, et tout est fait maison. Du croque-monsieur au confit de canard, en passant par les frites coupées le matin et les tartares préparés à la commande. La carte couvre tout : petit-déjeuner, déjeuner d'affaires, brunch dominical, apéro entre copains, dîner tardif après le théâtre.</p>
+                        <p>Aux manettes, Thomas accueille en patron et en hôte. Il connaît les habitués par leur prénom, raconte les vins comme on raconte des histoires, et veille à ce que chaque passage se termine sur un sourire.</p>
+                    </div>
+                </div>
+
+                <aside class="histoire__card">
+                    <div class="histoire__card-img">
+                        <img src="assets/table-logo.jpg" alt="Table Les Acrobates en terrasse">
+                    </div>
+                    <div class="histoire__card-inner">
+                        <p class="histoire__quote-mark">"</p>
+                        <blockquote class="histoire__quote">
+                            J'ai tout apprécié dans ce restaurant : le style et les objets de la salle, la cuisine délicieuse et l'addition raisonnable pour Paris. Je le recommande vraiment.
+                        </blockquote>
+                        <p class="histoire__quote-author">— Avis Tripadvisor</p>
+                        <div class="histoire__rating">
+                            <span class="histoire__stars">★★★★★</span>
+                            <span class="histoire__rating-text">4,6 sur 5 · 1053 avis</span>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <section class="carte" id="carte">
+        <div class="carte__inner">
+            <div class="carte__head">
+                <div class="carte__label">
+                    <span class="histoire__num">02</span>
+                    <span class="histoire__cat">La Carte</span>
+                </div>
+                <h2 class="section__title section__title--center">
+                    Une carte de <em>brasserie</em>,<br>
+                    fidèle à <em>la maison</em>.
+                </h2>
+                <p class="carte__intro">Tous nos plats sont faits maison, à base de produits frais. La carte évolue au fil des saisons et des inspirations du chef.</p>
+            </div>
+
+            <div class="carte__formula">
+                <div class="carte__formula-tag">Du lundi au vendredi · 12h - 15h</div>
+                <h3 class="carte__formula-title">Formule déjeuner · 16,80 €</h3>
+                <p class="carte__formula-sub">Entrée + Plat ou Plat + Dessert</p>
+                <div class="carte__formula-grid">
+                    <div>
+                        <h4>Entrée</h4>
+                        <p>Œufs Mayo<br>Terrine de Campagne<br>Nems poulet</p>
+                    </div>
+                    <div>
+                        <h4>Plat</h4>
+                        <p>Suggestion du chef<br>Poulet au Satay<br>Bœuf Thaï et riz</p>
+                    </div>
+                    <div>
+                        <h4>Dessert</h4>
+                        <p>Dessert du jour<br>Mousse Chocolat<br>Crêpes au choix</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carte__signature">
+                <h3 class="carte__signature-title">Les classiques de la maison</h3>
+                <div class="carte__signature-grid">
+                    <figure class="carte__sig-item">
+                        <img src="assets/oeufs-mayo.jpg" alt="Œufs mayonnaise" loading="lazy">
+                        <figcaption>
+                            <span>Œufs Mayo</span>
+                            <span>6 €</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="carte__sig-item">
+                        <img src="assets/escargots.jpg" alt="Escargots Extra Gros" loading="lazy">
+                        <figcaption>
+                            <span>Escargots Extra Gros</span>
+                            <span>9,5 / 18 €</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="carte__sig-item">
+                        <img src="assets/tartare.jpg" alt="Tartare de bœuf" loading="lazy">
+                        <figcaption>
+                            <span>Tartare de Bœuf</span>
+                            <span>16 €</span>
+                        </figcaption>
+                    </figure>
+                    <figure class="carte__sig-item">
+                        <img src="assets/confit-canard.jpg" alt="Confit de canard" loading="lazy">
+                        <figcaption>
+                            <span>Confit de Canard</span>
+                            <span>19 €</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <div class="carte__sections">
+                <article class="carte__section">
+                    <h3 class="carte__section-title">Pour commencer</h3>
+                    <ul class="carte__list">
+                        <li><span class="carte__name">Œufs Mayo</span><span class="carte__dots"></span><span class="carte__price">6 €</span></li>
+                        <li><span class="carte__name">Soupe à l'Oignon gratinée</span><span class="carte__dots"></span><span class="carte__price">8,5 €</span></li>
+                        <li><span class="carte__name">Terrine de campagne, cornichons et salade</span><span class="carte__dots"></span><span class="carte__price">7 €</span></li>
+                        <li><span class="carte__name">Escargots Extra Gros · « La Maison de l'Escargot »</span><span class="carte__dots"></span><span class="carte__price">9,5 / 18 €</span></li>
+                        <li><span class="carte__name">Saumon fumé, crème ciboulette &amp; blinis maison</span><span class="carte__dots"></span><span class="carte__price">14,5 €</span></li>
+                        <li><span class="carte__name">Nems au poulet (x4)</span><span class="carte__dots"></span><span class="carte__price">7,5 €</span></li>
+                    </ul>
+                </article>
+
+                <article class="carte__section">
+                    <h3 class="carte__section-title">Salades signature</h3>
+                    <ul class="carte__list">
+                        <li><span class="carte__name">La César · iceberg, poulet crispy, œuf, croûtons, grana padano</span><span class="carte__dots"></span><span class="carte__price">15,5 €</span></li>
+                        <li><span class="carte__name">Les Acrobates · poulet satay, carottes au miel, cacahuète, coriandre</span><span class="carte__dots"></span><span class="carte__price">15,5 €</span></li>
+                        <li><span class="carte__name">La Bœuf Thaï · bœuf mariné, soja, carottes, coriandre, concombre</span><span class="carte__dots"></span><span class="carte__price">16 €</span></li>
+                        <li><span class="carte__name">La Biquette · crottins de chèvre rôtis, noix, salade</span><span class="carte__dots"></span><span class="carte__price">15,5 €</span></li>
+                        <li><span class="carte__name">Le Bo-Bun des Acrobates · nouilles sautées, nem, sauce nuoc nam</span><span class="carte__dots"></span><span class="carte__price">16,5 €</span></li>
+                    </ul>
+                </article>
+
+                <article class="carte__section">
+                    <h3 class="carte__section-title">Les plats</h3>
+                    <ul class="carte__list">
+                        <li><span class="carte__name">Tartare de Bœuf, frites maison</span><span class="carte__dots"></span><span class="carte__price">16 €</span></li>
+                        <li><span class="carte__name">Bavette d'Aloyau, confiture d'oignons, frites maison</span><span class="carte__dots"></span><span class="carte__price">17 €</span></li>
+                        <li><span class="carte__name">Confit de Canard, pommes sautées à l'ail et au persil</span><span class="carte__dots"></span><span class="carte__price">19 €</span></li>
+                        <li><span class="carte__name">Brochette de poulet au satay, riz parfumé</span><span class="carte__dots"></span><span class="carte__price">15,5 €</span></li>
+                        <li><span class="carte__name">Filet de Bar, sauce vierge et purée maison</span><span class="carte__dots"></span><span class="carte__price">17 €</span></li>
+                        <li><span class="carte__name">Entrecôte maturée 220g, frites maison · poivre ou roquefort</span><span class="carte__dots"></span><span class="carte__price">22 €</span></li>
+                        <li><span class="carte__name">Wok des Acrobates · bœuf ou poulet</span><span class="carte__dots"></span><span class="carte__price">17 €</span></li>
+                    </ul>
+                </article>
+
+                <article class="carte__section">
+                    <h3 class="carte__section-title">Burgers &amp; Sur le pouce</h3>
+                    <ul class="carte__list">
+                        <li><span class="carte__name">Burger des Acrobates · cheddar, bacon, confiture d'oignons, frites</span><span class="carte__dots"></span><span class="carte__price">17 €</span></li>
+                        <li><span class="carte__name">Burger de la Place Beauvau · poulet crispy, cantal, sauce tartare</span><span class="carte__dots"></span><span class="carte__price">17 €</span></li>
+                        <li><span class="carte__name">Veggie Burger · steak de légumes maison</span><span class="carte__dots"></span><span class="carte__price">16 €</span></li>
+                        <li><span class="carte__name">Fish &amp; Chips, sauce tartare maison</span><span class="carte__dots"></span><span class="carte__price">16 €</span></li>
+                        <li><span class="carte__name">Croque-Monsieur ou Madame, frites maison</span><span class="carte__dots"></span><span class="carte__price">14,5 / 15,5 €</span></li>
+                        <li><span class="carte__name">Avocado toast au saumon fumé</span><span class="carte__dots"></span><span class="carte__price">14 €</span></li>
+                    </ul>
+                </article>
+
+                <article class="carte__section">
+                    <h3 class="carte__section-title">Desserts maison</h3>
+                    <ul class="carte__list">
+                        <li><span class="carte__name">Tiramisu maison</span><span class="carte__dots"></span><span class="carte__price">7,5 €</span></li>
+                        <li><span class="carte__name">Mousse au Chocolat maison</span><span class="carte__dots"></span><span class="carte__price">7 €</span></li>
+                        <li><span class="carte__name">Moelleux au chocolat, glace vanille</span><span class="carte__dots"></span><span class="carte__price">8 €</span></li>
+                        <li><span class="carte__name">Crème Brûlée</span><span class="carte__dots"></span><span class="carte__price">7 €</span></li>
+                        <li><span class="carte__name">Crêpes maison · sucre, confiture, caramel beurre salé, Nutella</span><span class="carte__dots"></span><span class="carte__price">5 €</span></li>
+                        <li><span class="carte__name">La Brioche des Acrobates</span><span class="carte__dots"></span><span class="carte__price">7,5 €</span></li>
+                    </ul>
+                </article>
+            </div>
+
+            <div class="carte__bar">
+                <div class="carte__bar-block">
+                    <h4>Petit-déjeuner</h4>
+                    <p><strong>Le Parisien · 8 €</strong><br>Boisson chaude, jus pressé, tartine, croissant</p>
+                    <p><strong>L'Anglais · 12 €</strong><br>Boisson chaude, jus, toast, œufs bacon ou omelette</p>
+                </div>
+                <div class="carte__bar-block">
+                    <h4>Happy Hours</h4>
+                    <p>Du lundi au vendredi · 16h - 21h</p>
+                    <p>Pinte de bière 5 € · Verre de vin 5 € · Cocktails 7 €</p>
+                </div>
+                <div class="carte__bar-block">
+                    <h4>Brunch &amp; Apéro</h4>
+                    <p>Brunch servi le dimanche</p>
+                    <p>Planches charcuterie, fromages affinés, tapas dès 17,5 €</p>
+                </div>
+            </div>
+
+            <p class="carte__footer">Service continu · Carte des vins, cocktails et bières disponible sur place · La maison n'accepte pas les chèques · Minimum CB 10 €</p>
+        </div>
+    </section>
+
+    <section class="galerie" id="galerie">
+        <div class="galerie__inner">
+            <div class="galerie__head">
+                <div class="carte__label">
+                    <span class="histoire__num">03</span>
+                    <span class="histoire__cat">L'Ambiance</span>
+                </div>
+                <h2 class="section__title">
+                    Une déco qui <em>raconte</em><br>
+                    et un quartier qui <em>vit</em>.
+                </h2>
+            </div>
+
+            <div class="galerie__grid">
+                <figure class="galerie__item galerie__item--tall">
+                    <img src="assets/devanture.jpg" alt="Devanture Les Acrobates" loading="lazy">
+                </figure>
+                <figure class="galerie__item">
+                    <img src="assets/terrasse.jpg" alt="Terrasse face à Beaubourg" loading="lazy">
+                </figure>
+                <figure class="galerie__item">
+                    <img src="assets/croque.jpg" alt="Croque-Madame frites maison" loading="lazy">
+                </figure>
+                <figure class="galerie__item galerie__item--wide">
+                    <img src="assets/vitrine.jpg" alt="Vitrine du restaurant" loading="lazy">
+                </figure>
+                <figure class="galerie__item">
+                    <img src="assets/creme-brulee.jpg" alt="Crème brûlée caramélisée au chalumeau" loading="lazy">
+                </figure>
+                <figure class="galerie__item">
+                    <img src="assets/poisson.jpg" alt="Filet de bar et purée maison" loading="lazy">
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <section class="reservation" id="reservation">
+        <div class="reservation__inner">
+            <div class="carte__label carte__label--light">
+                <span class="histoire__num">04</span>
+                <span class="histoire__cat">Réservation</span>
+            </div>
+            <h2 class="reservation__title">
+                Réservez en <em>direct</em>,<br>
+                sans intermédiaire.
+            </h2>
+            <p class="reservation__sub">Un coup de fil à Thomas suffit. Il prend votre table avec le sourire, sans commission, sans frais cachés.</p>
+
+            <div class="reservation__cta-block">
+                <a href="tel:+33142729870" class="reservation__phone-btn">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                    <span class="reservation__phone-num">01 42 72 98 70</span>
+                    <span class="reservation__phone-label">Cliquez pour appeler</span>
+                </a>
+            </div>
+
+            <div class="reservation__details">
+                <div class="reservation__detail">
+                    <p class="reservation__detail-label">Pour 1 à 30 personnes</p>
+                    <p class="reservation__detail-text">Privatisation possible sur demande</p>
+                </div>
+                <div class="reservation__detail">
+                    <p class="reservation__detail-label">Horaires d'appel</p>
+                    <p class="reservation__detail-text">Tous les jours · 7h - 1h</p>
+                </div>
+                <div class="reservation__detail">
+                    <p class="reservation__detail-label">Par email</p>
+                    <p class="reservation__detail-text"><a href="mailto:thomas@lesacrobates.fr">thomas@lesacrobates.fr</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="infos" id="infos">
+        <div class="infos__inner">
+            <div class="infos__grid">
+                <div class="infos__col">
+                    <div class="carte__label">
+                        <span class="histoire__num">05</span>
+                        <span class="histoire__cat">Nous trouver</span>
+                    </div>
+                    <h2 class="section__title">
+                        Au <em>20 rue du Renard</em>,<br>
+                        face au Centre Pompidou.
+                    </h2>
+
+                    <div class="infos__block">
+                        <p class="infos__label">Adresse</p>
+                        <p class="infos__text">20 Rue du Renard<br>75004 Paris · Le Marais</p>
+                        <a href="https://maps.google.com/?q=Les+Acrobates+20+rue+du+Renard+75004+Paris" target="_blank" rel="noopener" class="infos__link">Itinéraire Google Maps →</a>
+                    </div>
+
+                    <div class="infos__block">
+                        <p class="infos__label">Téléphone</p>
+                        <a href="tel:+33142729870" class="infos__phone">01 42 72 98 70</a>
+                    </div>
+
+                    <div class="infos__block">
+                        <p class="infos__label">Email</p>
+                        <a href="mailto:thomas@lesacrobates.fr" class="infos__phone infos__phone--small">thomas@lesacrobates.fr</a>
+                    </div>
+
+                    <div class="infos__block">
+                        <p class="infos__label">Horaires</p>
+                        <ul class="infos__hours">
+                            <li><span>Lundi - Samedi</span><span>7h - 2h</span></li>
+                            <li><span>Dimanche</span><span>8h - 00h</span></li>
+                        </ul>
+                        <p class="infos__highlight">Service continu toute la journée</p>
+                    </div>
+
+                    <div class="infos__block">
+                        <p class="infos__label">Accès</p>
+                        <p class="infos__text">Métro Rambuteau (ligne 11) · 150m<br>Métro Hôtel de Ville (lignes 1 et 11) · 250m</p>
+                    </div>
+
+                    <div class="infos__social">
+                        <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+                        <a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+                    </div>
+                </div>
+
+                <div class="infos__map">
+                    <iframe
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=2.3490%2C48.8580%2C2.3550%2C48.8610&amp;layer=mapnik&amp;marker=48.8595%2C2.3520"
+                        width="100%"
+                        height="100%"
+                        style="border:0;"
+                        loading="lazy"
+                        title="Localisation Les Acrobates - 20 rue du Renard, Paris"></iframe>
+                    <a href="https://maps.google.com/?q=20+rue+du+Renard+75004+Paris" target="_blank" rel="noopener" class="infos__map-link">Ouvrir dans Google Maps →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer__inner">
+            <div class="footer__top">
+                <p class="footer__brand">Les Acrobates</p>
+                <p class="footer__tagline">Brasserie parisienne · 20 rue du Renard, 75004</p>
+            </div>
+            <div class="footer__bottom">
+                <p>© <span id="year"></span> Les Acrobates · Tous droits réservés</p>
+                <div class="footer__links">
+                    <a href="#hero">Haut de page</a>
+                    <a href="tel:+33142729870">Réserver · 01 42 72 98 70</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
